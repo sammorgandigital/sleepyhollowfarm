@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sleepy Hollow Farm Campground | Oshkosh, Wisconsin</title>
+<meta name="description" content="Tent sites, RV sites, cabins and a farmhouse on Wisconsin farmland in Oshkosh. Swimming pond, sand beaches and EAA AirVenture camping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --green:#16a34a;--green-dk:#15803d;--forest:#14532d;--deep:#0b3320;--night:#072414;
+  --mint:#f0fdf4;--mint-2:#dcfce7;--mint-3:#bbf7d0;--leaf:#4ade80;
+  --gold:#fbbf24;--gold-2:#f59e0b;--cream:#fffbeb;
+  --ink:#16251c;--slate:#2c3e50;--muted:#4b5a52;--line:#e2ebe5;
+  --r:20px;--ease:cubic-bezier(.22,.61,.36,1);
+  --sh:0 14px 34px rgba(11,51,32,.12);--sh-lg:0 28px 70px rgba(7,36,20,.28);
+  --head:'Bricolage Grotesque',system-ui,sans-serif;--body:'Nunito Sans',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--body);font-size:17.5px;line-height:1.7;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1240px,92%);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.08;letter-spacing:-.02em;color:var(--deep)}
+h2{font-size:clamp(2.2rem,4.6vw,3.6rem);font-weight:800}
+h3{font-weight:700}
+.tag{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .9rem;border-radius:999px;background:var(--mint-2);color:var(--green-dk);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.tag.on-dark{background:rgba(251,191,36,.16);color:var(--gold)}
+.sub{color:var(--muted);font-size:1.1rem;max-width:600px}
+.sec{padding:120px 0;position:relative}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:54px;flex-wrap:wrap}
+.head-row h2{margin-top:.8rem;max-width:640px}
+.head-row .sub{max-width:430px}
+.hl{position:relative;white-space:nowrap;color:var(--green-dk)}
+.hl::after{content:"";position:absolute;left:0;right:0;bottom:.05em;height:.28em;background:var(--gold);opacity:.55;z-index:-1;border-radius:4px;transform:scaleX(0);transform-origin:left;transition:transform 1s .3s var(--ease)}
+.in .hl::after,.hl.in::after{transform:scaleX(1)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.6rem;border-radius:14px;font-weight:800;font-size:1rem;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s,border-color .3s;white-space:nowrap}
+.btn .fa-arrow-right{transition:transform .3s var(--ease)}
+.btn:hover .fa-arrow-right{transform:translateX(5px)}
+.b-green{background:var(--green);color:#fff;box-shadow:0 10px 24px rgba(22,163,74,.35)}
+.b-green:hover{background:var(--green-dk);transform:translateY(-3px);box-shadow:0 16px 32px rgba(22,163,74,.45)}
+.b-gold{background:var(--gold);color:var(--night);box-shadow:0 10px 24px rgba(245,158,11,.3)}
+.b-gold:hover{background:#fcd34d;transform:translateY(-3px)}
+.b-line{border:2px solid var(--line);color:var(--deep);background:#fff}
+.b-line:hover{border-color:var(--green);color:var(--green-dk);transform:translateY(-3px)}
+.b-glass{border:1.5px solid rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
+.b-glass:hover{background:#fff;color:var(--deep);transform:translateY(-3px)}
+
+/* ===== Top strip + nav ===== */
+.topstrip{background:var(--night);color:var(--mint-3);font-size:.88rem;font-weight:600}
+.topstrip .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.topstrip span,.topstrip a{display:inline-flex;align-items:center;gap:.45rem}
+.topstrip i{color:var(--gold)}
+.topstrip a:hover{color:#fff}
+.ts-r{display:flex;gap:1.4rem}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.scrolled{border-color:var(--line);box-shadow:0 8px 24px rgba(11,51,32,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand img{width:62px;border-radius:10px;transition:transform .35s var(--ease)}
+.brand:hover img{transform:rotate(-4deg) scale(1.05)}
+.brand b{font-family:var(--head);font-weight:800;font-size:1.25rem;line-height:1;color:var(--deep);display:block}
+.brand small{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.menu{display:flex;align-items:center;gap:.2rem;list-style:none}
+.menu a{display:block;padding:.55rem .8rem;border-radius:10px;font-weight:700;font-size:.96rem;color:var(--slate);position:relative;transition:color .25s}
+.menu a:not(.btn)::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.3rem;height:2px;background:var(--green);border-radius:2px;transform:scaleX(0);transition:transform .3s var(--ease)}
+.menu a:not(.btn):hover,.menu a.active{color:var(--green-dk)}
+.menu a:not(.btn):hover::after,.menu a.active::after{transform:scaleX(1)}
+.menu .btn{margin-left:.6rem;padding:.75rem 1.2rem;color:#fff}
+.burger{display:none;width:48px;height:48px;border-radius:12px;background:var(--mint-2);color:var(--deep);font-size:1.25rem}
+
+/* ===== HERO: far photo / mid hills / close fence ===== */
+.hero{position:relative;min-height:calc(100vh - 116px);min-height:calc(100svh - 116px);display:flex;align-items:center;overflow:hidden;isolation:isolate;color:#fff;padding:80px 0 230px}
+.far{position:absolute;inset:0;z-index:-5;background:url('https://www.sleepyhollowfarm.com/public_2246_71b7b8df62554269bb9cd99ada68a3d3.jpg') center 40%/cover;animation:zoom 22s ease-out forwards}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1.02)}}
+.tint{position:absolute;inset:0;z-index:-4;background:linear-gradient(90deg,rgba(7,36,20,.9) 0%,rgba(7,36,20,.65) 45%,rgba(7,36,20,.15) 100%),linear-gradient(0deg,rgba(7,36,20,.7),transparent 40%)}
+.mid,.close{position:absolute;left:0;right:0;bottom:0;pointer-events:none;will-change:transform}
+.mid{z-index:-3;height:46%}
+.close{z-index:-2;height:30%}
+.mid svg,.close svg{position:absolute;bottom:0;left:-2%;width:104%;height:100%}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero-copy .tag{margin-bottom:1.4rem}
+.hero h1{color:#fff;font-size:clamp(3rem,7vw,5.8rem);font-weight:800;line-height:.95;letter-spacing:-.035em;margin-bottom:1.4rem}
+.hero h1 span{display:block;color:var(--gold)}
+.hero p{font-size:1.18rem;color:var(--mint-2);max-width:520px;margin-bottom:2rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem}
+.hm{display:flex;align-items:center;gap:.7rem}
+.hm i{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.12);color:var(--gold)}
+.hm b{display:block;font-family:var(--head);font-size:1.3rem;line-height:1}
+.hm small{color:var(--mint-3);font-weight:600;font-size:.85rem}
+.hero-in>*{opacity:0;transform:translateY(28px);animation:up .9s var(--ease) forwards}
+.hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}.hero-in>*:nth-child(5){animation-delay:.48s}
+@keyframes up{to{opacity:1;transform:none}}
+
+/* Planner card */
+.planner{background:#fff;color:var(--ink);border-radius:24px;padding:1.8rem;box-shadow:var(--sh-lg);opacity:0;transform:translateY(40px);animation:up 1s .5s var(--ease) forwards}
+.planner h3{font-size:1.5rem;display:flex;align-items:center;gap:.6rem}
+.planner h3 i{color:var(--green)}
+.planner>p{color:var(--muted);font-size:.95rem;margin:.2rem 0 1.2rem}
+.pf{margin-bottom:.95rem}
+.pf label{display:block;font-weight:800;font-size:.85rem;color:var(--slate);margin-bottom:.35rem}
+.pf select,.pf input{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:var(--mint);font-size:1rem;transition:border-color .3s,background .3s,box-shadow .3s}
+.pf select:focus,.pf input:focus{outline:none;border-color:var(--green);background:#fff;box-shadow:0 0 0 4px rgba(22,163,74,.14)}
+.pf-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.stepper{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--mint);overflow:hidden}
+.stepper button{width:46px;height:48px;font-size:1rem;color:var(--green-dk);transition:background .25s}
+.stepper button:hover{background:var(--mint-2)}
+.stepper output{flex:1;text-align:center;font-weight:800}
+.estimate{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.1rem;border-radius:14px;background:var(--deep);color:#fff;margin:1.1rem 0 1rem}
+.estimate small{display:block;color:var(--mint-3);font-size:.8rem;font-weight:700}
+.estimate b{font-family:var(--head);font-size:1.9rem;color:var(--gold);line-height:1}
+.estimate .rule{font-size:.82rem;color:var(--mint-3);text-align:right;max-width:46%}
+.estimate .rule.warn{color:#fca5a5}
+.planner .btn{width:100%}
+.fine{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.7rem}
+
+/* ===== Stay picker (stands on the fence) ===== */
+.stays{position:relative;z-index:3;margin-top:-120px}
+.stay-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stay{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/3.7;color:#fff;box-shadow:var(--sh-lg);isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:1.4rem;cursor:pointer;text-align:left}
+.stay img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s var(--ease)}
+.stay::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,36,20,0) 30%,rgba(7,36,20,.92));transition:background .4s}
+.stay:hover img{transform:scale(1.09)}
+.stay:hover::before{background:linear-gradient(180deg,rgba(20,83,45,.25) 0%,rgba(7,36,20,.95))}
+.stay .ic{position:absolute;top:1.2rem;left:1.2rem;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);font-size:1.2rem;transition:background .3s,color .3s,transform .4s var(--ease)}
+.stay:hover .ic{background:var(--gold);color:var(--night);transform:rotate(-8deg)}
+.stay h3{color:#fff;font-size:1.6rem}
+.stay p{color:var(--mint-2);font-size:.95rem;line-height:1.45;margin:.25rem 0 .9rem}
+.stay .from{display:flex;align-items:center;justify-content:space-between;padding-top:.9rem;border-top:1px solid rgba(255,255,255,.2)}
+.stay .from b{font-family:var(--head);font-size:1.5rem;color:var(--gold)}
+.stay .from b small{font-family:var(--body);font-size:.8rem;color:var(--mint-3);font-weight:600}
+.stay .from i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--deep);transition:transform .35s var(--ease)}
+.stay:hover .from i{transform:translateX(4px)}
+
+/* ===== Story band ===== */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story-text p{color:var(--muted);margin-top:1rem}
+.story-text h2{margin-top:.8rem}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.6rem 0 2rem}
+.checks li{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--slate)}
+.checks i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--mint-2);color:var(--green);font-size:.8rem}
+.collage{position:relative;height:540px}
+.collage figure{position:absolute;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-lg);border:6px solid #fff}
+.collage img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.collage figure:hover img{transform:scale(1.07)}
+.c1{left:0;top:0;width:62%;height:70%}
+.c2{right:0;top:12%;width:46%;height:48%}
+.c3{left:22%;bottom:0;width:52%;height:42%}
+.ring{position:absolute;right:4%;bottom:6%;width:132px;height:132px;border-radius:50%;background:var(--gold);color:var(--night);display:grid;place-items:center;text-align:center;font-weight:800;box-shadow:var(--sh);animation:spinIn 1s var(--ease) both}
+.ring b{font-family:var(--head);font-size:2.4rem;display:block;line-height:.9}
+.ring small{font-size:.78rem;line-height:1.2;display:block}
+.numbers{margin-top:90px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--deep);border-radius:24px;overflow:hidden;box-shadow:var(--sh)}
+.num{padding:2rem 1.5rem;color:#fff;border-right:1px solid rgba(255,255,255,.1);transition:background .35s}
+.num:last-child{border-right:0}
+.num:hover{background:var(--forest)}
+.num i{color:var(--gold);font-size:1.3rem}
+.num b{display:block;font-family:var(--head);font-size:3rem;line-height:1;margin:.5rem 0 .2rem}
+.num span{color:var(--mint-3);font-weight:600}
+
+/* ===== Rates table ===== */
+.rates{background:var(--mint)}
+.filter{display:flex;flex-wrap:wrap;gap:.5rem;background:#fff;padding:.4rem;border-radius:16px;border:1px solid var(--line);width:max-content;max-width:100%}
+.filter button{padding:.7rem 1.15rem;border-radius:12px;font-weight:800;font-size:.95rem;color:var(--slate);display:inline-flex;align-items:center;gap:.5rem;transition:background .3s,color .3s}
+.filter button:hover{color:var(--green-dk);background:var(--mint)}
+.filter button[aria-pressed="true"]{background:var(--deep);color:#fff}
+.filter button[aria-pressed="true"] i{color:var(--gold)}
+.table{margin-top:26px;background:#fff;border-radius:22px;border:1px solid var(--line);overflow:hidden;box-shadow:var(--sh)}
+.tr{display:grid;grid-template-columns:2.1fr 1fr 1fr 1fr 1.25fr;align-items:center;gap:1rem;padding:1.3rem 1.8rem;border-bottom:1px solid var(--line);transition:background .3s,opacity .4s,transform .4s var(--ease)}
+.tr:last-child{border-bottom:0}
+.tr.th{background:var(--deep);color:var(--mint-3);font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:1rem 1.8rem}
+.tr:not(.th):hover{background:var(--mint)}
+.tr.hide{display:none}
+.tr.pop{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.site{display:flex;gap:1rem;align-items:center}
+.site .si{width:50px;height:50px;flex:none;border-radius:14px;display:grid;place-items:center;background:var(--mint-2);color:var(--green-dk);font-size:1.15rem;transition:all .35s var(--ease)}
+.tr:hover .si{background:var(--green);color:#fff;transform:rotate(-6deg)}
+.site h3{font-size:1.2rem}
+.site p{font-size:.9rem;color:var(--muted);line-height:1.45}
+.cell b{font-family:var(--head);font-size:1.45rem;color:var(--deep)}
+.cell.night b{color:var(--green-dk);font-size:1.7rem}
+.cell small{display:none}
+.cell .na{color:#9aa8a0;font-weight:600}
+.stay-rule{font-size:.88rem;font-weight:700;color:#92400e;background:var(--cream);border:1px solid #fde68a;padding:.35rem .7rem;border-radius:10px;display:inline-block;line-height:1.4}
+.rates-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:26px;padding:1.3rem 1.6rem;border-radius:18px;background:#fff;border:1px dashed var(--mint-3)}
+.rates-foot p{display:flex;gap:1.4rem;flex-wrap:wrap;font-weight:700;color:var(--slate)}
+.rates-foot i{color:var(--green);margin-right:.35rem}
+
+/* ===== Amenities bento ===== */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.bx{position:relative;border-radius:var(--r);overflow:hidden;isolation:isolate;color:#fff;padding:1.4rem;display:flex;flex-direction:column;justify-content:flex-end}
+.bx img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s var(--ease)}
+.bx::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(7,36,20,.9))}
+.bx:hover img{transform:scale(1.08)}
+.bx h3{color:#fff;font-size:1.4rem}
+.bx p{color:var(--mint-2);font-size:.95rem;line-height:1.45}
+.bx .chip{position:absolute;top:1.1rem;left:1.1rem;display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .8rem;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);font-weight:800;font-size:.82rem;transition:background .3s,color .3s}
+.bx:hover .chip{background:var(--gold);color:var(--night)}
+.b-big{grid-column:span 2;grid-row:span 2}
+.b-wide{grid-column:span 2}
+.bx.solid{background:var(--deep);justify-content:space-between}
+.bx.solid::before{display:none}
+.bx.solid .hours{display:grid;gap:.6rem}
+.bx.solid .hours div{display:flex;align-items:center;gap:.7rem;font-weight:700}
+.bx.solid .hours i{color:var(--gold);width:20px}
+.bx.solid h3 i{color:var(--gold)}
+.mini-amen{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.ma{display:flex;align-items:center;gap:.9rem;padding:1.05rem 1.15rem;border-radius:16px;border:1px solid var(--line);background:#fff;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.ma:hover{transform:translateY(-5px);box-shadow:var(--sh);border-color:var(--mint-3)}
+.ma i{width:46px;height:46px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--mint-2);color:var(--green-dk);font-size:1.1rem;transition:all .35s var(--ease)}
+.ma:hover i{background:var(--green);color:#fff;transform:scale(1.08)}
+.ma b{display:block;font-weight:800;color:var(--deep);line-height:1.3}
+.ma span{font-size:.9rem;color:var(--muted)}
+
+/* ===== EAA ===== */
+.eaa{background:var(--night);color:#fff;overflow:hidden;isolation:isolate}
+.eaa-photo{position:absolute;top:0;right:0;bottom:0;width:48%;z-index:-2;background:url('https://www.sleepyhollowfarm.com/public_ea3e_1de66c6bf81f40819d1ea4c7e8d9b7fa.jpg') center/cover}
+.eaa-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(7,36,20,.55) 45%,rgba(7,36,20,.2))}
+.eaa h2{color:#fff;margin:.9rem 0 1rem;max-width:600px}
+.eaa h2 span{color:var(--gold)}
+.eaa .sub{color:var(--mint-2)}
+.eaa-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:2.4rem 0;max-width:820px}
+.ec{padding:1.2rem;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);transition:transform .35s var(--ease),background .3s,border-color .3s}
+.ec:hover{transform:translateY(-6px);background:rgba(251,191,36,.12);border-color:rgba(251,191,36,.5)}
+.ec i{color:var(--gold);font-size:1.25rem}
+.ec small{display:block;color:var(--mint-3);font-weight:700;font-size:.8rem;margin-top:.6rem}
+.ec b{font-family:var(--head);font-size:1.15rem;line-height:1.2}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:3rem;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:23px;height:2px;background:rgba(255,255,255,.15)}
+.timeline::after{content:"";position:absolute;left:0;top:23px;height:2px;width:var(--prog,0%);background:var(--gold);transition:width 1.6s var(--ease)}
+.tl{position:relative;padding-right:1.2rem}
+.tl .dot{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--night);border:2px solid rgba(255,255,255,.25);font-family:var(--head);font-weight:800;color:var(--mint-3);position:relative;z-index:1;transition:all .4s var(--ease)}
+.tl.lit .dot{border-color:var(--gold);color:var(--gold)}
+.tl:hover .dot{background:var(--gold);color:var(--night);transform:scale(1.1)}
+.tl h4{color:#fff;font-size:1.05rem;margin:1rem 0 .35rem}
+.tl p{color:var(--mint-3);font-size:.9rem;line-height:1.5}
+.eaa-bottom{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.12)}
+.eaa-bottom p{flex:1;min-width:280px;color:var(--mint-3);font-size:.93rem}
+.eaa-bottom p b{color:var(--gold)}
+
+/* ===== Info tabs (vertical) ===== */
+.info{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:start}
+.vtabs{position:sticky;top:110px;display:grid;gap:10px}
+.vt{display:flex;align-items:center;gap:.9rem;width:100%;padding:1rem 1.1rem;border-radius:16px;border:1.5px solid var(--line);background:#fff;text-align:left;font-weight:800;color:var(--slate);transition:all .3s var(--ease)}
+.vt i{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--mint-2);color:var(--green-dk);transition:all .3s}
+.vt small{display:block;font-weight:600;font-size:.85rem;color:var(--muted)}
+.vt:hover{border-color:var(--green);transform:translateX(4px)}
+.vt[aria-selected="true"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.vt[aria-selected="true"] small{color:var(--mint-3)}
+.vt[aria-selected="true"] i{background:var(--gold);color:var(--night)}
+.season{margin-top:6px;padding:1.3rem;border-radius:16px;background:var(--cream);border:1px solid #fde68a}
+.season b{font-family:var(--head);font-size:1.3rem;color:#92400e;display:block}
+.season span{color:#92400e;font-weight:600;font-size:.95rem}
+.vpanel{display:none;background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.2rem;box-shadow:var(--sh)}
+.vpanel.show{display:block;animation:pop .5s var(--ease)}
+.vpanel h3{font-size:1.9rem;margin-bottom:.4rem}
+.vpanel>p{color:var(--muted);margin-bottom:1.4rem}
+.rule-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rg{display:flex;gap:.9rem;padding:1.05rem;border-radius:14px;background:var(--mint);transition:background .3s,transform .3s var(--ease)}
+.rg:hover{background:var(--mint-2);transform:translateY(-3px)}
+.rg i{color:var(--green);font-size:1.1rem;margin-top:.25rem;width:22px;text-align:center;flex:none}
+.rg p{font-size:.96rem;line-height:1.55;color:var(--ink)}
+.rg p b{color:var(--deep)}
+.rg.full{grid-column:1/-1}
+.alert{display:flex;align-items:center;gap:.8rem;padding:1rem 1.2rem;border-radius:14px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;font-weight:800;margin-bottom:1rem}
+
+/* ===== Reviews + gallery ===== */
+.reviews{background:var(--mint);padding:90px 0}
+.rv{display:grid;grid-template-columns:auto 1fr auto;gap:50px;align-items:center;background:#fff;border-radius:26px;padding:2.4rem 2.8rem;box-shadow:var(--sh);border:1px solid var(--line)}
+.rv-score{text-align:center}
+.rv-score b{font-family:var(--head);font-size:5rem;line-height:.9;color:var(--deep)}
+.stars{color:var(--gold);letter-spacing:.15rem;margin:.4rem 0 .2rem}
+.rv-score small{color:var(--muted);font-weight:700}
+.rv-text h2{font-size:clamp(1.8rem,3vw,2.5rem)}
+.rv-text p{color:var(--muted);margin-top:.5rem}
+.rv-btns{display:grid;gap:.7rem}
+
+.strip-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:30px}
+.arrows{display:flex;gap:.6rem}
+.arrows button{width:52px;height:52px;border-radius:50%;border:2px solid var(--line);color:var(--deep);transition:all .3s var(--ease)}
+.arrows button:hover{background:var(--deep);border-color:var(--deep);color:var(--gold);transform:scale(1.06)}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4vw 24px;margin:0 -4vw;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.shot{flex:0 0 clamp(260px,30vw,420px);aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;position:relative;scroll-snap-align:start;cursor:zoom-in;box-shadow:var(--sh)}
+.shot:nth-child(even){aspect-ratio:4/4.3;align-self:flex-end}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.4rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(7,36,20,.85));color:#fff;font-weight:700;transform:translateY(8px);opacity:.92;transition:all .4s var(--ease)}
+.shot figcaption i{color:var(--gold);margin-right:.4rem}
+.shot:hover img{transform:scale(1.07)}
+.shot:hover figcaption{transform:none;opacity:1}
+
+.lb{position:fixed;inset:0;z-index:300;background:rgba(4,22,12,.95);display:grid;place-items:center;padding:4vh 5vw;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.lb.open{opacity:1;visibility:visible}
+.lb figure{text-align:center}
+.lb img{max-height:80vh;width:auto;margin:0 auto;border-radius:14px;transform:scale(.95);transition:transform .45s var(--ease)}
+.lb.open img{transform:none}
+.lb figcaption{color:var(--mint-2);margin-top:1rem;font-weight:700}
+.lbb{position:absolute;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:1.2rem;transition:all .3s}
+.lbb:hover{background:var(--gold);color:var(--night)}
+.lb-x{top:22px;right:22px}.lb-p{left:22px;top:50%;translate:0 -50%}.lb-n{right:22px;top:50%;translate:0 -50%}
+
+/* ===== Contact ===== */
+.contact{background:var(--deep);color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:50px;position:relative;overflow:hidden;isolation:isolate}
+.contact::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(74,222,128,.18),transparent 70%);z-index:-1}
+.contact h2{color:#fff;margin:.8rem 0 .6rem}
+.contact .sub{color:var(--mint-2);margin-bottom:1.8rem}
+.cl{list-style:none;display:grid;gap:10px}
+.cl a,.cl li>div{display:flex;gap:1rem;align-items:center;padding:.9rem 1rem;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:all .3s var(--ease)}
+.cl a:hover{background:rgba(255,255,255,.12);transform:translateX(5px);border-color:rgba(251,191,36,.4)}
+.cl i{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--green);color:#fff}
+.cl small{display:block;color:var(--mint-3);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.cl b{font-weight:700;line-height:1.4;word-break:break-word}
+.quick-links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.quick-links a{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-weight:700;font-size:.9rem;transition:all .3s}
+.quick-links a:hover{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:2rem;box-shadow:var(--sh-lg)}
+.form h3{font-size:1.6rem}
+.form>p{color:var(--muted);font-size:.95rem;margin:.2rem 0 1.2rem}
+.fld{margin-bottom:.9rem}
+.fld label{display:block;font-weight:800;font-size:.88rem;color:var(--slate);margin-bottom:.3rem}
+.fld input,.fld textarea,.fld select{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:var(--mint);font-size:1rem;transition:all .3s}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:none;border-color:var(--green);background:#fff;box-shadow:0 0 0 4px rgba(22,163,74,.14)}
+.fld textarea{min-height:120px;resize:vertical}
+.fld .er{display:none;color:#b91c1c;font-size:.85rem;font-weight:700;margin-top:.25rem}
+.fld.bad input,.fld.bad textarea{border-color:#ef4444;background:#fef2f2}
+.fld.bad .er{display:block}
+.form .btn{width:100%}
+.ok{display:none;margin-top:.9rem;padding:.85rem 1rem;border-radius:12px;background:var(--mint-2);color:var(--forest);font-weight:700;align-items:center;gap:.6rem}
+.ok.show{display:flex;animation:pop .4s var(--ease)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.map{margin-top:24px;height:340px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0}
+
+/* ===== Footer with ground ===== */
+footer{background:var(--night);color:var(--mint-3);margin-top:120px;position:relative}
+footer .ground{position:absolute;bottom:100%;left:0;width:100%;height:80px}
+.f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding:40px 0 50px}
+footer h4{color:#fff;font-size:1.15rem;margin-bottom:1rem}
+footer p{font-size:.96rem}
+footer .brand b{color:#fff}
+footer .brand{margin-bottom:1rem}
+.fl{list-style:none;display:grid;gap:.5rem;font-size:.96rem}
+.fl a{display:inline-flex;gap:.5rem;align-items:center;transition:color .25s,transform .25s}
+.fl a:hover{color:var(--gold);transform:translateX(4px)}
+.fl i{color:var(--leaf);width:16px}
+.soc{display:flex;gap:.6rem;margin-top:1.2rem}
+.soc a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#fff;transition:all .3s var(--ease)}
+.soc a:hover{background:var(--gold);color:var(--night);transform:translateY(-3px)}
+.f-bot{border-top:1px solid rgba(255,255,255,.1);padding:1.3rem 0;text-align:center;font-size:.9rem}
+
+.totop{position:fixed;right:22px;bottom:22px;z-index:90;width:52px;height:52px;border-radius:14px;background:var(--green);color:#fff;box-shadow:0 10px 24px rgba(22,163,74,.4);opacity:0;transform:translateY(20px);pointer-events:none;transition:all .35s var(--ease)}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--deep);transform:translateY(-4px)}
+
+.rv-up{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv-up.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* ===== Responsive ===== */
+@media (max-width:1150px){
+  .menu a:not(.btn){padding:.5rem .55rem;font-size:.92rem}
+  .hero-grid{grid-template-columns:1fr 1fr;gap:36px}
+  .bento{grid-template-columns:repeat(3,1fr)}
+  .b-big{grid-column:span 2}
+  .mini-amen{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(3,1fr);row-gap:2rem}
+  .timeline::before,.timeline::after{display:none}
+}
+@media (max-width:980px){
+  .burger{display:grid;place-items:center}
+  .menu{position:fixed;inset:0 0 0 auto;width:min(340px,86vw);height:100vh;height:100dvh;background:#fff;flex-direction:column;align-items:stretch;padding:96px 20px 30px;gap:.25rem;transform:translateX(100%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s;box-shadow:-24px 0 60px rgba(0,0,0,.2);overflow-y:auto}
+  .menu.open{transform:none;visibility:visible}
+  .menu a:not(.btn){font-size:1.08rem;padding:.9rem 1rem;border-radius:12px}
+  .menu a:not(.btn):hover,.menu a.active{background:var(--mint)}
+  .menu a:not(.btn)::after{display:none}
+  .menu .btn{margin:1rem 0 0}
+  .burger{position:relative;z-index:2}
+  .ts-r .hide-sm{display:none}
+  .hero{padding:60px 0 180px}
+  .hero-grid,.story,.info,.contact{grid-template-columns:1fr}
+  .planner{max-width:520px}
+  .stay-grid{grid-template-columns:repeat(2,1fr)}
+  .stays{margin-top:-110px}
+  .collage{height:460px}
+  .numbers{grid-template-columns:repeat(2,1fr)}
+  .num:nth-child(2){border-right:0}
+  .num:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}
+  .tr.th{display:none}
+  .tr{grid-template-columns:repeat(3,1fr);padding:1.4rem}
+  .tr .site{grid-column:1/-1}
+  .tr .cell.rule{grid-column:1/-1}
+  .cell small{display:block;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .eaa-photo{width:100%;opacity:.35}
+  .eaa-cards{grid-template-columns:repeat(2,1fr)}
+  .vtabs{position:static;grid-template-columns:repeat(3,1fr)}
+  .vt small{display:none}
+  .season{grid-column:1/-1}
+  .rv{grid-template-columns:1fr;text-align:center;gap:24px;padding:2rem}
+  .rv-btns{grid-template-columns:1fr 1fr}
+  .contact{padding:36px 26px}
+  .f-top{grid-template-columns:1fr 1fr}
+  .sec{padding:90px 0}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .topstrip .wrap{justify-content:center}
+  .topstrip .ts-l{display:none}
+  .brand img{width:52px}
+  .brand b{font-size:1.1rem}
+  .hero-meta{gap:1rem}
+  .hero .btn{width:100%}
+  .planner{padding:1.4rem}
+  .stay-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .stay{aspect-ratio:3/4.2;padding:1rem}
+  .stay .ic{width:40px;height:40px;top:.9rem;left:.9rem}
+  .stay h3{font-size:1.2rem}
+  .stay p{display:none}
+  .stay .from b{font-size:1.2rem}
+  .stay .from i{width:32px;height:32px}
+  .checks{grid-template-columns:1fr}
+  .collage{height:380px}
+  .ring{width:104px;height:104px}.ring b{font-size:1.9rem}
+  .numbers{margin-top:60px}
+  .num{padding:1.4rem 1rem}.num b{font-size:2.3rem}
+  .filter{width:100%}
+  .filter button{flex:1 1 45%;justify-content:center;padding:.7rem .6rem;font-size:.9rem}
+  .tr{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr;grid-auto-rows:240px}
+  .b-big,.b-wide{grid-column:auto;grid-row:auto}
+  .mini-amen{grid-template-columns:1fr}
+  .eaa-cards{grid-template-columns:1fr 1fr}
+  .timeline{grid-template-columns:1fr}
+  .vtabs{grid-template-columns:1fr}
+  .vpanel{padding:1.4rem}
+  .rule-grid{grid-template-columns:1fr}
+  .rv-btns{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .form{padding:1.4rem}
+  .f-top{grid-template-columns:1fr}
+  .lb-p,.lb-n{top:auto;bottom:22px;translate:none}
+  .lb-p{left:calc(50% - 64px)}.lb-n{right:calc(50% - 64px)}
+}
+
+/* ===== Mobile hardening ===== */
+.hero-grid>*,.story>*,.info>*,.contact>*,.stay-grid>*,.bento>*,.mini-amen>*,.eaa-cards>*,.timeline>*,.rule-grid>*,.rv>*,.f-top>*,.numbers>*,.two>*,.pf-row>*,.tr>*{min-width:0}
+input,select,textarea{max-width:100%;min-width:0}
+@media (max-width:980px){
+  .hero-grid,.story,.info,.contact{grid-template-columns:minmax(0,1fr)}
+  .stay-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .wrap{width:min(1240px,90%)}
+  .btn{white-space:normal;text-align:center;line-height:1.3;padding:.95rem 1.2rem}
+  .hero{padding:44px 0 160px}
+  .hero h1{font-size:clamp(2.3rem,10.5vw,3rem);line-height:1}
+  .hero p{font-size:1.05rem}
+  .hero-copy .tag{margin-bottom:1rem}
+  .hero-copy>div:nth-of-type(1){display:grid!important;grid-template-columns:1fr}
+  .hero-meta{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.6rem}
+  .hm{flex-direction:column;align-items:flex-start;gap:.55rem;padding:.9rem;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px)}
+  .hm i{width:36px;height:36px;border-radius:10px;font-size:.95rem}
+  .hm b{font-size:1.05rem;line-height:1.2}
+  .hm small{display:block;font-size:.8rem;line-height:1.3;margin-top:.2rem}
+  .planner{max-width:none}
+  .pf-row{grid-template-columns:1fr}
+  .estimate{flex-direction:column;align-items:flex-start;gap:.4rem}
+  .estimate .rule{text-align:left;max-width:none}
+  h2{font-size:clamp(1.85rem,8vw,2.4rem)}
+  .hl{white-space:normal}
+  .sec{padding:72px 0}
+  .head-row{margin-bottom:34px;gap:1rem}
+  .head-row .sub,.sub{font-size:1rem}
+  .stays{margin-top:-100px}
+  .stay-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .stay h3{font-size:1.05rem}
+  .stay .from b{font-size:1.05rem}
+  .stay .from b small{display:none}
+  .collage{height:320px}
+  .c1{width:66%;height:66%}.c2{width:46%;height:46%}.c3{left:14%;width:56%;height:40%}
+  .collage figure{border-width:4px}
+  .ring{width:88px;height:88px;right:0;bottom:0}.ring b{font-size:1.6rem}.ring small{font-size:.68rem}
+  .story{gap:40px}
+  .numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .num b{font-size:2rem}
+  .num span{font-size:.88rem}
+  .filter{display:flex;flex-wrap:wrap;width:100%;gap:.5rem;background:none;border:0;padding:0}
+  .filter button{flex:0 0 auto;white-space:nowrap;font-size:.92rem;padding:.7rem 1.05rem;border-radius:999px;background:#fff;border:1.5px solid var(--line)}
+  .filter button[aria-pressed="true"]{border-color:var(--deep)}
+  .tr{grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;padding:1.1rem}
+  .tr .cell b{font-size:1.15rem}
+  .tr .cell.night b{font-size:1.3rem}
+  .site .si{width:42px;height:42px}
+  .site h3{font-size:1.08rem}
+  .rates-foot{flex-direction:column;align-items:stretch;padding:1.1rem}
+  .rates-foot p{flex-direction:column;gap:.4rem}
+  .rates-foot .btn{width:100%}
+  .bento{grid-auto-rows:210px}
+  .bx.solid{min-height:200px}
+  .eaa-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ec{padding:1rem}.ec b{font-size:1rem}
+  .eaa h2 span{display:block}
+  .eaa-bottom{flex-direction:column;align-items:stretch}
+  .eaa-bottom p{min-width:0}
+  .eaa-bottom .btn{width:100%}
+  .vt{padding:.85rem}
+  .rv{padding:1.5rem}
+  .rv-score b{font-size:4rem}
+  .strip-head .arrows button{width:46px;height:46px}
+  .shot{flex-basis:78vw}
+  .contact{padding:28px 18px;border-radius:24px;gap:30px}
+  .cl a,.cl li>div{padding:.8rem}
+  .cl i{width:40px;height:40px}
+  .cl b{font-size:.95rem}
+  .quick-links a{font-size:.85rem}
+  .map{height:280px}
+  .topstrip{font-size:.82rem}
+  .nav .wrap{height:70px}
+  .mini-amen{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ma{flex-direction:column;align-items:flex-start;gap:.6rem;padding:.95rem}
+  .ma i{width:40px;height:40px;font-size:1rem}
+  .ma b{font-size:.98rem}.ma span{font-size:.84rem;line-height:1.4;display:block}
+  .timeline{gap:1.1rem;margin-top:2.2rem}
+  .tl{display:grid;grid-template-columns:44px 1fr;column-gap:.9rem;padding-right:0}
+  .tl .dot{width:44px;height:44px;grid-row:span 2}
+  .tl h4{margin:.2rem 0 .15rem}
+  .cl b{overflow-wrap:anywhere}
+  footer{margin-top:90px}
+}
+@media (max-width:360px){
+  .hm b{font-size:.98rem}
+  .tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stay p{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .rv-up,.hero-in>*,.planner{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="wrap">
+    <span class="ts-l"><i class="fa-solid fa-location-dot"></i> 1679 W Waukau Ave., Oshkosh, WI 54902</span>
+    <div class="ts-r">
+      <span class="hide-sm"><i class="fa-regular fa-clock"></i> Office: Mon to Sat 8 to 8, Sun 9 to 5</span>
+      <a href="tel:9205090032"><i class="fa-solid fa-phone"></i> (920) 509-0032</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Sleepy Hollow Farm home">
+      <img src="https://www.sleepyhollowfarm.com/public_6c81_676c9ce3df4f46f082dafc6354662340.jpg" alt="Sleepy Hollow Farm logo">
+      <span><b>Sleepy Hollow Farm</b><small>Campground</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="menu" id="menu">
+      <li><a href="#stays">Stays</a></li>
+      <li><a href="#rates">Rates</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#eaa">AirVenture</a></li>
+      <li><a href="#info">Good to Know</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://www.campspot.com/book/sleepyhollowfarm" target="_blank" rel="noopener" class="btn b-green"><i class="fa-solid fa-calendar-check"></i> Book Now</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-label="Welcome">
+  <div class="far" aria-hidden="true"></div>
+  <div class="tint" aria-hidden="true"></div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy hero-in">
+      <span class="tag on-dark"><i class="fa-solid fa-leaf"></i> Oshkosh, Wisconsin</span>
+      <h1>Sleep easy on the farm. <span>Wake up to adventure.</span></h1>
+      <p>Cozy cabins, spacious tent and RV sites, a swimming pond with sand beaches, all on Wisconsin farmland right at the edge of Oshkosh.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:.9rem">
+        <a href="#stays" class="btn b-gold">Choose Your Stay <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#eaa" class="btn b-glass"><i class="fa-solid fa-plane"></i> EAA AirVenture</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hm"><i class="fa-solid fa-star"></i><div><b>4.0</b><small>100+ Google reviews</small></div></div>
+        <div class="hm"><i class="fa-solid fa-calendar-days"></i><div><b>Apr 19 to Oct 19</b><small>2027 season</small></div></div>
+      </div>
+    </div>
+
+    <form class="planner" id="planner" aria-label="Plan your stay">
+      <h3><i class="fa-solid fa-map-pin"></i> Plan your stay</h3>
+      <p>Get a quick estimate, then book on Campspot.</p>
+      <div class="pf">
+        <label for="pSite">Stay type</label>
+        <select id="pSite">
+          <option value="37|1|7">Tent Site (from $37)</option>
+          <option value="44|1|0">Standard RV Site (from $44)</option>
+          <option value="48|1|0">Deluxe RV Site (from $48)</option>
+          <option value="70|1|0">Pull Thru Site (from $70)</option>
+          <option value="75|1|0">Waterfront Site (from $75)</option>
+          <option value="75|2|7">Condo Cabin (from $75)</option>
+          <option value="90|2|7">Camping Cabin (from $90)</option>
+          <option value="115|2|7">Deluxe Cabin (from $115)</option>
+          <option value="105|2|7">Loft (from $105)</option>
+          <option value="180|2|7">Farmhouse (from $180)</option>
+        </select>
+      </div>
+      <div class="pf-row">
+        <div class="pf"><label for="pDate">Arrival</label><input type="date" id="pDate"></div>
+        <div class="pf"><label>Nights</label>
+          <div class="stepper"><button type="button" id="nMinus" aria-label="Fewer nights"><i class="fa-solid fa-minus"></i></button><output id="nights">2</output><button type="button" id="nPlus" aria-label="More nights"><i class="fa-solid fa-plus"></i></button></div>
+        </div>
+      </div>
+      <div class="estimate" aria-live="polite">
+        <div><small>Estimated from</small><b id="est">$74</b></div>
+        <div class="rule" id="rule">Starting rate, taxes not included</div>
+      </div>
+      <a href="https://www.campspot.com/book/sleepyhollowfarm" target="_blank" rel="noopener" class="btn b-green"><i class="fa-solid fa-calendar-check"></i> Check Availability on Campspot</a>
+      <p class="fine">Check in after 1:00 PM &middot; Check out before 12:00 PM</p>
+    </form>
+  </div>
+</section>
+
+<!-- STAY PICKER: stands on the fence -->
+<section class="stays" id="stays" aria-label="Ways to stay">
+  <div class="wrap stay-grid">
+    <a class="stay rv-up" href="#rates" data-filter="tent">
+      <img src="https://www.sleepyhollowfarm.com/public_5bd1_c8d9d40df5a342b8ae0f479bc5826adc.jpg" alt="Family camping at a tent site" loading="lazy">
+      <span class="ic"><i class="fa-solid fa-campground"></i></span>
+      <h3>Tent Sites</h3><p>Electric and water at every site.</p>
+      <div class="from"><b>$37 <small>/ night</small></b><i class="fa-solid fa-arrow-right"></i></div>
+    </a>
+    <a class="stay rv-up d1" href="#rates" data-filter="rv">
+      <img src="https://www.sleepyhollowfarm.com/public_0559_bf9b0e3f51e7440189a08d1d56c55c90.jpg" alt="RV at a campsite" loading="lazy">
+      <span class="ic"><i class="fa-solid fa-caravan"></i></span>
+      <h3>RV Sites</h3><p>Standard, deluxe, pull thru and waterfront.</p>
+      <div class="from"><b>$44 <small>/ night</small></b><i class="fa-solid fa-arrow-right"></i></div>
+    </a>
+    <a class="stay rv-up d2" href="#rates" data-filter="cabin">
+      <img src="https://www.sleepyhollowfarm.com/public_62ca_0f42d49e23f845d991b532b2ebf88247.jpg" alt="Cabin exterior" loading="lazy">
+      <span class="ic"><i class="fa-solid fa-tree"></i></span>
+      <h3>Cabins</h3><p>Air conditioned, some with a private bath.</p>
+      <div class="from"><b>$75 <small>/ night</small></b><i class="fa-solid fa-arrow-right"></i></div>
+    </a>
+    <a class="stay rv-up d3" href="#rates" data-filter="farm">
+      <img src="https://www.sleepyhollowfarm.com/public_b3ca_314c37a66ec74942bc71063f79d5bff0.jpg" alt="Furnished bedroom" loading="lazy">
+      <span class="ic"><i class="fa-solid fa-house-chimney"></i></span>
+      <h3>Farmhouse &amp; Loft</h3><p>Room for the whole family.</p>
+      <div class="from"><b>$105 <small>/ night</small></b><i class="fa-solid fa-arrow-right"></i></div>
+    </a>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="story">
+      <div class="collage rv-up">
+        <figure class="c1"><img src="https://images.unsplash.com/photo-1510672981848-a1c4f1cb5ccf?auto=format&fit=crop&w=900&q=80" alt="Family around a campfire at sunset" loading="lazy"></figure>
+        <figure class="c2"><img src="https://www.sleepyhollowfarm.com/public_cff9_7db3bf66b0474d03ab88063a9dba0aea.jpg" alt="The pavilion" loading="lazy"></figure>
+        <figure class="c3"><img src="https://www.sleepyhollowfarm.com/public_af0f_bdf69e2dfbbd4a2db2394334881c2cdf.jpg" alt="RV site with a campfire at night" loading="lazy"></figure>
+        <div class="ring"><div><b>20+</b><small>years of<br>memories</small></div></div>
+      </div>
+      <div class="story-text">
+        <span class="tag rv-up">Our Story</span>
+        <h2 class="rv-up d1">A Wisconsin <span class="hl">tradition</span>.</h2>
+        <p class="rv-up d2">Sleepy Hollow Farm Campground was born from a simple dream: to share the beauty of Wisconsin's countryside with families, adventurers, and anyone seeking a peaceful retreat. Nestled in the heart of Oshkosh, we offer a perfect blend of farm charm and outdoor adventure.</p>
+        <p class="rv-up d2">Whether you prefer a rustic tent under the stars or a cozy cabin with all the comforts, there is a spot waiting for you.</p>
+        <ul class="checks rv-up d3">
+          <li><i class="fa-solid fa-check"></i> Open and shaded sites</li>
+          <li><i class="fa-solid fa-check"></i> Pull thru and back in</li>
+          <li><i class="fa-solid fa-check"></i> Pets welcome on sites</li>
+          <li><i class="fa-solid fa-check"></i> Minutes from Lake Winnebago</li>
+        </ul>
+        <a href="#rates" class="btn b-green rv-up d4">See Sites &amp; Rates <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="numbers rv-up">
+      <div class="num"><i class="fa-solid fa-tractor"></i><b data-count="18">18+</b><span>Acres of farmland</span></div>
+      <div class="num"><i class="fa-solid fa-person-hiking"></i><b data-count="20">20+</b><span>Things to do</span></div>
+      <div class="num"><i class="fa-solid fa-heart"></i><b data-count="20">20+</b><span>Years of memories</span></div>
+      <div class="num"><i class="fa-solid fa-star"></i><b>4.0</b><span>100+ reviews</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RATES -->
+<section class="sec rates" id="rates">
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <span class="tag rv-up">Sites &amp; Rates</span>
+        <h2 class="rv-up d1">Every rate in one <span class="hl">easy view</span>.</h2>
+      </div>
+      <p class="sub rv-up d2">Prices are starting rates. Filter by the way you camp and compare nightly, weekly and monthly prices at a glance.</p>
+    </div>
+
+    <div class="filter rv-up" role="group" aria-label="Filter sites">
+      <button aria-pressed="true" data-f="all"><i class="fa-solid fa-border-all"></i> All</button>
+      <button aria-pressed="false" data-f="tent"><i class="fa-solid fa-campground"></i> Tent</button>
+      <button aria-pressed="false" data-f="rv"><i class="fa-solid fa-caravan"></i> RV</button>
+      <button aria-pressed="false" data-f="cabin"><i class="fa-solid fa-tree"></i> Cabins</button>
+      <button aria-pressed="false" data-f="farm"><i class="fa-solid fa-house-chimney"></i> Farmhouse &amp; Loft</button>
+    </div>
+
+    <div class="table rv-up d1" id="rateTable">
+      <div class="tr th"><span>Site</span><span>Nightly</span><span>Weekly</span><span>Monthly</span><span>Stay rules</span></div>
+
+      <div class="tr" data-t="tent">
+        <div class="site"><span class="si"><i class="fa-solid fa-campground"></i></span><div><h3>Tent Site</h3><p>Electric and water</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$37</b></div>
+        <div class="cell"><small>Weekly</small><b>$250</b></div>
+        <div class="cell"><small>Monthly</small><span class="na">n/a</span></div>
+        <div class="cell rule"><span class="stay-rule">7 night maximum</span></div>
+      </div>
+      <div class="tr" data-t="rv">
+        <div class="site"><span class="si"><i class="fa-solid fa-caravan"></i></span><div><h3>Standard RV Site</h3><p>Electric / water</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$44</b></div>
+        <div class="cell"><small>Weekly</small><b>$300</b></div>
+        <div class="cell"><small>Monthly</small><b>$800</b></div>
+        <div class="cell rule"><span class="na">No minimum</span></div>
+      </div>
+      <div class="tr" data-t="rv">
+        <div class="site"><span class="si"><i class="fa-solid fa-faucet-drip"></i></span><div><h3>Deluxe RV Site</h3><p>Electric / water / sewer</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$48</b></div>
+        <div class="cell"><small>Weekly</small><b>$400</b></div>
+        <div class="cell"><small>Monthly</small><b>$900</b></div>
+        <div class="cell rule"><span class="na">No minimum</span></div>
+      </div>
+      <div class="tr" data-t="rv">
+        <div class="site"><span class="si"><i class="fa-solid fa-road"></i></span><div><h3>Pull Thru Site</h3><p>Electric / water / sewer</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$70</b></div>
+        <div class="cell"><small>Weekly</small><b>$515</b></div>
+        <div class="cell"><small>Monthly</small><b>$1,100</b></div>
+        <div class="cell rule"><span class="na">No minimum</span></div>
+      </div>
+      <div class="tr" data-t="rv">
+        <div class="site"><span class="si"><i class="fa-solid fa-water"></i></span><div><h3>Waterfront Site</h3><p>Electric / water / sewer</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$75</b></div>
+        <div class="cell"><small>Weekly</small><b>$515</b></div>
+        <div class="cell"><small>Monthly</small><b>$1,100</b></div>
+        <div class="cell rule"><span class="na">No minimum</span></div>
+      </div>
+      <div class="tr" data-t="cabin">
+        <div class="site"><span class="si"><i class="fa-solid fa-user-group"></i></span><div><h3>Condo Cabin</h3><p>Sleeps 2 adults, double or 2 twin beds, A/C, electricity</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$75</b></div>
+        <div class="cell"><small>Weekly</small><span class="na">n/a</span></div>
+        <div class="cell"><small>Monthly</small><span class="na">n/a</span></div>
+        <div class="cell rule"><span class="stay-rule">2 night min, 7 night max</span></div>
+      </div>
+      <div class="tr" data-t="cabin">
+        <div class="site"><span class="si"><i class="fa-solid fa-door-open"></i></span><div><h3>Camping Cabin</h3><p>One room cabin, A/C, electricity</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$90</b></div>
+        <div class="cell"><small>Weekly</small><b>$550</b></div>
+        <div class="cell"><small>Monthly</small><span class="na">n/a</span></div>
+        <div class="cell rule"><span class="stay-rule">2 night min, 7 night max</span></div>
+      </div>
+      <div class="tr" data-t="cabin">
+        <div class="site"><span class="si"><i class="fa-solid fa-bath"></i></span><div><h3>Deluxe Cabin</h3><p>One room, A/C, private full bathroom, mini fridge and microwave</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$115</b></div>
+        <div class="cell"><small>Weekly</small><b>$700</b></div>
+        <div class="cell"><small>Monthly</small><span class="na">n/a</span></div>
+        <div class="cell rule"><span class="stay-rule">2 night min, 7 night max</span></div>
+      </div>
+      <div class="tr" data-t="farm">
+        <div class="site"><span class="si"><i class="fa-solid fa-bed"></i></span><div><h3>Loft</h3><p>Two double beds, A/C, small fridge, microwave, WiFi</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$105</b></div>
+        <div class="cell"><small>Weekly</small><span class="na">n/a</span></div>
+        <div class="cell"><small>Monthly</small><span class="na">n/a</span></div>
+        <div class="cell rule"><span class="stay-rule">2 night min, 7 night max</span></div>
+      </div>
+      <div class="tr" data-t="farm">
+        <div class="site"><span class="si"><i class="fa-solid fa-house-chimney"></i></span><div><h3>Farmhouse</h3><p>4 bedrooms, 1 full bath, fully furnished, A/C and heat, TV and WiFi</p></div></div>
+        <div class="cell night"><small>Nightly</small><b>$180</b></div>
+        <div class="cell"><small>Weekly</small><b>$1,100</b></div>
+        <div class="cell"><small>Monthly</small><span class="na">n/a</span></div>
+        <div class="cell rule"><span class="stay-rule">2 night min, 7 night max</span></div>
+      </div>
+    </div>
+
+    <div class="rates-foot rv-up">
+      <p><span><i class="fa-solid fa-right-to-bracket"></i>Check in after 1:00 PM</span><span><i class="fa-solid fa-right-from-bracket"></i>Check out before 12:00 PM</span></p>
+      <a href="https://www.campspot.com/book/sleepyhollowfarm" target="_blank" rel="noopener" class="btn b-green"><i class="fa-solid fa-calendar-check"></i> Book on Campspot</a>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="sec" id="amenities">
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <span class="tag rv-up">Amenities</span>
+        <h2 class="rv-up d1">Summer days at the <span class="hl">pond</span>.</h2>
+      </div>
+      <p class="sub rv-up d2">Swim, play and relax, then head into Oshkosh or out on Lake Winnebago. Everything you need is right here.</p>
+    </div>
+
+    <div class="bento">
+      <article class="bx b-big rv-up">
+        <img src="https://www.sleepyhollowfarm.com/public_54a4_01915dc3e9054f838952c5b8e0f1d97d.jpg" alt="Swimming pond with inflatables" loading="lazy">
+        <span class="chip"><i class="fa-solid fa-person-swimming"></i> Swimming Pond</span>
+        <h3>Brand new WIBIT inflatables</h3><p>Our swimming pond is the heart of summer at the farm, with life jackets required for everyone.</p>
+      </article>
+      <article class="bx rv-up d1">
+        <img src="https://www.sleepyhollowfarm.com/public_9c14_6edc7601a7a64e1d8daacc6584c18265.JPG" alt="Sand beach" loading="lazy">
+        <span class="chip"><i class="fa-solid fa-umbrella-beach"></i> Beaches</span>
+        <h3>Sand beaches</h3><p>Perfect for relaxing and playing.</p>
+      </article>
+      <article class="bx solid rv-up d2">
+        <h3 style="color:#fff"><i class="fa-solid fa-clock"></i> Pond info</h3>
+        <div class="hours">
+          <div><i class="fa-solid fa-sun"></i> Open 11 AM to 6 PM</div>
+          <div><i class="fa-solid fa-ticket"></i> Day passes $10</div>
+          <div><i class="fa-solid fa-money-bill-wave"></i> Cash or Venmo</div>
+        </div>
+      </article>
+      <article class="bx rv-up d1">
+        <img src="https://www.sleepyhollowfarm.com/public_e768_26d419b612e1456da4367c9b5522f56a.jpg" alt="New bathrooms" loading="lazy">
+        <span class="chip"><i class="fa-solid fa-restroom"></i> Bathrooms</span>
+        <h3>New bathrooms</h3><p>Clean, spacious, flush toilets.</p>
+      </article>
+      <article class="bx rv-up d2">
+        <img src="https://www.sleepyhollowfarm.com/public_8c61_d4ae19032a8c4b19b0a644e6f9df1ee8.jpg" alt="Private showers" loading="lazy">
+        <span class="chip"><i class="fa-solid fa-shower"></i> Showers</span>
+        <h3>Private showers</h3><p>Modern stalls, rustic charm.</p>
+      </article>
+      <article class="bx b-wide rv-up">
+        <img src="https://www.sleepyhollowfarm.com/public_ae12_b38f41b80a1c4b8980dac1d51b4a42eb.jpg" alt="Lake Winnebago" loading="lazy">
+        <span class="chip"><i class="fa-solid fa-sailboat"></i> Nearby</span>
+        <h3>Lake Winnebago</h3><p>Close by for boating, fishing and swimming.</p>
+      </article>
+      <article class="bx b-wide rv-up d1">
+        <img src="https://www.sleepyhollowfarm.com/public_ce36_35f5cbd51d4840ce862fc9a32a1dedd6.jpg" alt="City of Oshkosh" loading="lazy">
+        <span class="chip"><i class="fa-solid fa-city"></i> Next door</span>
+        <h3>City of Oshkosh</h3><p>Shopping, dining and entertainment right next door.</p>
+      </article>
+    </div>
+
+    <div class="mini-amen">
+      <div class="ma rv-up"><i class="fa-solid fa-people-roof"></i><div><b>Pavilion</b><span>Groups and private events</span></div></div>
+      <div class="ma rv-up d1"><i class="fa-solid fa-martini-glass-citrus"></i><div><b>Bar</b><span>Open most weekends</span></div></div>
+      <div class="ma rv-up d2"><i class="fa-solid fa-gamepad"></i><div><b>Gaming Machines</b><span>Fun for all ages</span></div></div>
+      <div class="ma rv-up d3"><i class="fa-solid fa-store"></i><div><b>Camp Store</b><span>Essentials, snacks, firewood</span></div></div>
+      <div class="ma rv-up"><i class="fa-solid fa-shirt"></i><div><b>Laundry</b><span>Keep your clothes fresh</span></div></div>
+      <div class="ma rv-up d1"><i class="fa-solid fa-wifi"></i><div><b>Free WiFi</b><span>Central hotspots</span></div></div>
+      <div class="ma rv-up d2"><i class="fa-solid fa-fish"></i><div><b>Pond Fishing</b><span>Catch and release, anytime</span></div></div>
+      <div class="ma rv-up d3"><i class="fa-solid fa-dumpster"></i><div><b>Dump Station</b><span>On site for RVs</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EAA -->
+<section class="sec eaa" id="eaa">
+  <div class="eaa-photo" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="tag on-dark rv-up"><i class="fa-solid fa-plane"></i> World's largest aviation convention</span>
+    <h2 class="rv-up d1">Camp for <span>EAA AirVenture 2027</span> right in Oshkosh.</h2>
+    <p class="sub rv-up d2">Join us during the world's greatest aviation celebration. Spots fill through a wait list, so here is how it works.</p>
+
+    <div class="eaa-cards">
+      <div class="ec rv-up"><i class="fa-solid fa-plane-departure"></i><small>Event dates</small><b>July 26 to Aug 1, 2027</b></div>
+      <div class="ec rv-up d1"><i class="fa-solid fa-hand-holding-dollar"></i><small>Deposits due</small><b>Jan 1 to 15, 2027</b></div>
+      <div class="ec rv-up d2"><i class="fa-solid fa-moon"></i><small>Minimum stay</small><b>10 nights</b></div>
+      <div class="ec rv-up d3"><i class="fa-solid fa-truck-pickup"></i><small>Earliest arrival</small><b>July 21, 2027</b></div>
+    </div>
+
+    <ol class="timeline" id="timeline">
+      <li class="tl"><span class="dot">1</span><h4>During AirVenture</h4><p>We start a list of returning and new guests for next year.</p></li>
+      <li class="tl"><span class="dot">2</span><h4>Returning guests first</h4><p>Current guests get the chance to keep their site.</p></li>
+      <li class="tl"><span class="dot">3</span><h4>December confirm</h4><p>By December 15 we know which sites are open.</p></li>
+      <li class="tl"><span class="dot">4</span><h4>Filling open sites</h4><p>We match unit sizes from the wait list to open sites.</p></li>
+      <li class="tl"><span class="dot">5</span><h4>January deposits</h4><p>Half the total, January 1 to 15. No exceptions.</p></li>
+      <li class="tl"><span class="dot">6</span><h4>July 1 balance</h4><p>Remaining balance due July 1, 2027.</p></li>
+    </ol>
+
+    <div class="eaa-bottom rv-up">
+      <p><b>Cancellation:</b> cancel at least 2 weeks before arrival or monies paid are forfeited. Refunds go back to the card used, or by check for cash and check deposits, minus a $35 processing fee. Camp credit avoids the fee. No cash refunds. No early deposits accepted.</p>
+      <a href="tel:9205090032" class="btn b-gold"><i class="fa-solid fa-phone"></i> Call or Text</a>
+      <a href="mailto:info@sleepyhollowfarm.com?subject=EAA%20AirVenture%202027" class="btn b-glass"><i class="fa-solid fa-envelope"></i> Join the List</a>
+    </div>
+  </div>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section class="sec" id="info">
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <span class="tag rv-up">Good to Know</span>
+        <h2 class="rv-up d1">A few simple <span class="hl">house rules</span>.</h2>
+      </div>
+      <p class="sub rv-up d2">Follow the Golden Rule and treat fellow campers with respect. These keep the farm safe, quiet and fun for everyone.</p>
+    </div>
+
+    <div class="info">
+      <div class="vtabs rv-up" role="tablist" aria-label="Rules">
+        <button class="vt" role="tab" aria-selected="true" aria-controls="r-camp" id="v1"><i class="fa-solid fa-campground"></i><span>Campground<small>Terms of service</small></span></button>
+        <button class="vt" role="tab" aria-selected="false" aria-controls="r-swim" id="v2" tabindex="-1"><i class="fa-solid fa-person-swimming"></i><span>Swimming<small>Pond and beach</small></span></button>
+        <button class="vt" role="tab" aria-selected="false" aria-controls="r-fish" id="v3" tabindex="-1"><i class="fa-solid fa-fish"></i><span>Fishing<small>Catch and release</small></span></button>
+        <div class="season"><b>2027 Season</b><span>Open April 19 to October 19</span></div>
+      </div>
+
+      <div>
+        <div class="vpanel show" id="r-camp" role="tabpanel" aria-labelledby="v1">
+          <h3>Campground rules</h3>
+          <p>Management may remove anyone due to inexcusable behavior.</p>
+          <div class="rule-grid">
+            <div class="rg"><i class="fa-solid fa-gauge"></i><p><b>5 mph speed limit.</b> Many pedestrians, including children.</p></div>
+            <div class="rg"><i class="fa-solid fa-volume-xmark"></i><p><b>Quiet time 11 PM to 7 AM,</b> strictly enforced. Keep noise within your site and supervise children.</p></div>
+            <div class="rg full"><i class="fa-solid fa-screwdriver-wrench"></i><p><b>All hydraulic and electric levelers must have boards under them.</b> No boards? Check some out at the office with a small deposit.</p></div>
+            <div class="rg"><i class="fa-solid fa-paw"></i><p><b>Pets welcome,</b> but not in buildings or cabins. Leashed, picked up after and never left unattended.</p></div>
+            <div class="rg"><i class="fa-solid fa-ban"></i><p><b>No fireworks.</b> No smoking in any building, including cabins.</p></div>
+            <div class="rg"><i class="fa-solid fa-fire"></i><p><b>Firewood is sold at the store.</b> No cutting standing trees or gathering wood on the grounds.</p></div>
+            <div class="rg"><i class="fa-solid fa-trash-can"></i><p><b>Bag all garbage</b> and use the dumpster. No pick up service. No burning anything but wood ($40 cleanup fee).</p></div>
+            <div class="rg full"><i class="fa-solid fa-droplet-slash"></i><p><b>No gray water on the ground.</b> Wisconsin State Law prohibits it, so portable holding containers must be used.</p></div>
+          </div>
+        </div>
+
+        <div class="vpanel" id="r-swim" role="tabpanel" aria-labelledby="v2">
+          <h3>Swimming rules</h3>
+          <div class="alert"><i class="fa-solid fa-triangle-exclamation"></i> No lifeguard on duty. Swim at your own risk.</div>
+          <div class="rule-grid">
+            <div class="rg full"><i class="fa-solid fa-life-ring"></i><p><b>Everyone must sign a waiver and wear a life jacket.</b> No exceptions.</p></div>
+            <div class="rg"><i class="fa-solid fa-child-reaching"></i><p>Children under 12 must be with an adult.</p></div>
+            <div class="rg"><i class="fa-solid fa-hand"></i><p>No pushing or shoving on the inflatables.</p></div>
+            <div class="rg"><i class="fa-solid fa-wine-glass-empty"></i><p>No glass containers on the beach.</p></div>
+            <div class="rg"><i class="fa-solid fa-dog"></i><p>Dogs may swim before and after swim hours, kept under control and cleaned up after.</p></div>
+          </div>
+        </div>
+
+        <div class="vpanel" id="r-fish" role="tabpanel" aria-labelledby="v3">
+          <h3>Fishing rules</h3>
+          <p>Fishing is allowed in the pond at any time.</p>
+          <div class="rule-grid">
+            <div class="rg"><i class="fa-solid fa-rotate"></i><p><b>Practice catch and release.</b></p></div>
+            <div class="rg"><i class="fa-solid fa-person-swimming"></i><p>Never cast toward swimmers or the inflatables.</p></div>
+            <div class="rg"><i class="fa-solid fa-broom"></i><p>Leave no line, bait or lures on the beach.</p></div>
+            <div class="rg"><i class="fa-solid fa-scissors"></i><p>If a fish is hooked deep, cut the line without pulling.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="rv rv-up">
+      <div class="rv-score">
+        <b>4.0</b>
+        <div class="stars" aria-label="4 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <small>100+ Google reviews</small>
+      </div>
+      <div class="rv-text">
+        <span class="tag">What campers say</span>
+        <h2 style="margin-top:.6rem">Loved for its peaceful feel and friendly staff.</h2>
+        <p>Close to the city, but you would never know it. Read what guests say about their stay, or share your own.</p>
+      </div>
+      <div class="rv-btns">
+        <a href="https://www.google.com/search?q=Sleepy+Hollow+Farm+Campground+Oshkosh+reviews" target="_blank" rel="noopener" class="btn b-green"><i class="fa-brands fa-google"></i> Read Reviews</a>
+        <a href="https://www.google.com/search?q=Sleepy+Hollow+Farm+Campground+Oshkosh+reviews" target="_blank" rel="noopener" class="btn b-line"><i class="fa-solid fa-pen"></i> Leave a Review</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="strip-head">
+      <div>
+        <span class="tag rv-up">Captured Moments</span>
+        <h2 class="rv-up d1" style="margin-top:.8rem">Four seasons at the farm.</h2>
+      </div>
+      <div class="arrows rv-up"><button id="gPrev" aria-label="Previous photos"><i class="fa-solid fa-arrow-left"></i></button><button id="gNext" aria-label="Next photos"><i class="fa-solid fa-arrow-right"></i></button></div>
+    </div>
+    <div class="strip" id="strip">
+      <figure class="shot"><img src="https://www.sleepyhollowfarm.com/public_cd66_2764ace4bd7d48879c4e3de987552942.jpg" alt="Dramatic clouds over Lake Winnebago" loading="lazy"><figcaption><i class="fa-solid fa-cloud"></i>Big skies over the lake</figcaption></figure>
+      <figure class="shot"><img src="https://www.sleepyhollowfarm.com/public_ed3b_58aa526ef6a24e43af0e1a6eeb2caf9b.jpg" alt="Cabin bedroom interior" loading="lazy"><figcaption><i class="fa-solid fa-bed"></i>Inside a cozy cabin</figcaption></figure>
+      <figure class="shot"><img src="https://www.sleepyhollowfarm.com/public_8e11_fa3ca6f035534cae804e653acbd9d25a.jpg" alt="Oshkosh Airport Tower at dusk" loading="lazy"><figcaption><i class="fa-solid fa-tower-observation"></i>Oshkosh Airport Tower at dusk</figcaption></figure>
+      <figure class="shot"><img src="https://www.sleepyhollowfarm.com/public_cf70_127f6b0c73474397b2306ee0ac4a5931.jpg" alt="Snow covered path through the trees" loading="lazy"><figcaption><i class="fa-solid fa-snowflake"></i>Winter on the farm</figcaption></figure>
+      <figure class="shot"><img src="https://images.unsplash.com/photo-1533575770077-052fa2c609fc?auto=format&fit=crop&w=900&q=80" alt="Starry night sky over the campground" loading="lazy"><figcaption><i class="fa-solid fa-star"></i>Starry nights</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv-up">
+      <div>
+        <span class="tag on-dark">Plan your visit</span>
+        <h2>We'd love to host you.</h2>
+        <p class="sub">Questions about sites, cabins, groups or AirVenture? Reach out any way you like.</p>
+        <ul class="cl">
+          <li><a href="tel:9205090032"><i class="fa-solid fa-phone"></i><div><small>Call or text</small><b>(920) 509-0032</b></div></a></li>
+          <li><a href="mailto:sleepyhollowfarm@gmail.com"><i class="fa-solid fa-envelope"></i><div><small>Email</small><b>sleepyhollowfarm<wbr>@gmail.com</b></div></a></li>
+          <li><a href="https://maps.google.com/?q=1679+W+Waukau+Ave+Oshkosh+WI+54902" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><div><small>Address &middot; GPS N 43° 58' 49.475" W 88° 34' 27.93"</small><b>1679 W Waukau Ave., Oshkosh, WI 54902</b></div></a></li>
+          <li><div><i class="fa-solid fa-clock"></i><div><small>Office hours</small><b>Mon to Sat 8 AM to 8 PM &middot; Sun 9 AM to 5 PM</b></div></div></li>
+        </ul>
+        <div class="quick-links">
+          <a href="https://www.accuweather.com/en/us/oshkosh/54901/weather-forecast/331524" target="_blank" rel="noopener"><i class="fa-solid fa-cloud-sun"></i> Oshkosh weather</a>
+          <a href="https://www.visitoshkosh.com/things-to-do/" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> Things to do</a>
+          <a href="https://www.facebook.com/SleepyHollowFarmCampground/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+        </div>
+      </div>
+
+      <form class="form" id="cform" novalidate>
+        <h3>Send a message</h3>
+        <p>Please write a few sentences so we can help you best.</p>
+        <div class="two">
+          <div class="fld"><label for="fn">Name</label><input id="fn" name="name" autocomplete="name" placeholder="Your name"><span class="er">Please enter your name.</span></div>
+          <div class="fld"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email" placeholder="you@email.com"><span class="er">Please enter a valid email.</span></div>
+        </div>
+        <div class="fld"><label for="ft">Topic</label><select id="ft" name="topic"><option>General question</option><option>Tent or RV site</option><option>Cabin, Farmhouse or Loft</option><option>EAA AirVenture</option><option>Pavilion or group event</option></select></div>
+        <div class="fld"><label for="fm">Message</label><textarea id="fm" name="message" placeholder="Your dates, group size and what you need"></textarea><span class="er">Please write at least 10 characters.</span></div>
+        <button type="submit" class="btn b-green"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        <div class="ok" id="ok" role="status"><i class="fa-solid fa-circle-check"></i> Your email app is opening with your message ready.</div>
+      </form>
+    </div>
+    <div class="map rv-up">
+      <iframe title="Map to Sleepy Hollow Farm Campground" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=1679%20W%20Waukau%20Ave%2C%20Oshkosh%2C%20WI%2054902&z=14&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <svg class="ground" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#072414" d="M0 80V40c180-26 360-36 560-26 200 10 360 30 560 26 140-3 240-14 320-24v64z"/></svg>
+  <div class="wrap f-top">
+    <div>
+      <a href="#top" class="brand"><img src="https://www.sleepyhollowfarm.com/public_6c81_676c9ce3df4f46f082dafc6354662340.jpg" alt="Sleepy Hollow Farm logo"><span><b>Sleepy Hollow Farm</b><small>Campground</small></span></a>
+      <p>Tent sites, RV sites, cabins and a farmhouse on Wisconsin farmland, right on the edge of Oshkosh.</p>
+      <div class="soc"><a href="https://www.facebook.com/SleepyHollowFarmCampground/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="mailto:sleepyhollowfarm@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a><a href="tel:9205090032" aria-label="Call"><i class="fa-solid fa-phone"></i></a></div>
+    </div>
+    <div><h4>Explore</h4><ul class="fl"><li><a href="#stays"><i class="fa-solid fa-angle-right"></i> Stays</a></li><li><a href="#rates"><i class="fa-solid fa-angle-right"></i> Rates</a></li><li><a href="#amenities"><i class="fa-solid fa-angle-right"></i> Amenities</a></li><li><a href="#eaa"><i class="fa-solid fa-angle-right"></i> EAA AirVenture</a></li><li><a href="#info"><i class="fa-solid fa-angle-right"></i> Good to Know</a></li></ul></div>
+    <div><h4>Visit</h4><ul class="fl"><li><i class="fa-solid fa-calendar"></i> April 19 to October 19</li><li><i class="fa-solid fa-right-to-bracket"></i> Check in after 1 PM</li><li><i class="fa-solid fa-right-from-bracket"></i> Check out before 12 PM</li><li><i class="fa-solid fa-ticket"></i> Day passes $10</li></ul></div>
+    <div><h4>Contact</h4><ul class="fl"><li><a href="tel:9205090032"><i class="fa-solid fa-phone"></i> (920) 509-0032</a></li><li><a href="mailto:sleepyhollowfarm@gmail.com"><i class="fa-solid fa-envelope"></i> Email us</a></li><li><a href="https://maps.google.com/?q=1679+W+Waukau+Ave+Oshkosh+WI+54902" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Get directions</a></li><li><a href="https://www.campspot.com/book/sleepyhollowfarm" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check"></i> Book on Campspot</a></li></ul></div>
+  </div>
+  <div class="f-bot">© <span id="yr">2026</span> Sleepy Hollow Farm Campground. All rights reserved.</div>
+</footer>
+
+<button class="totop" id="totop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lbb lb-x" id="lbX" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lbb lb-p" id="lbP" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <figure><img id="lbI" src="" alt=""><figcaption id="lbC"></figcaption></figure>
+  <button class="lbb lb-n" id="lbN" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<script>
+(()=>{
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+  $('#yr').textContent=new Date().getFullYear();
+
+  /* Scroll: nav, back to top, depth layers */
+  const nav=$('#nav'),top=$('#totop'),layers=$$('[data-depth]');
+  let tick=false;
+  const onS=()=>{const y=scrollY;nav.classList.toggle('scrolled',y>10);top.classList.toggle('show',y>800);
+    if(!reduce&&y<innerHeight*1.3)layers.forEach(l=>l.style.transform=`translate3d(0,${y*l.dataset.depth}px,0)`);tick=false};
+  addEventListener('scroll',()=>{if(!tick){requestAnimationFrame(onS);tick=true}},{passive:true});onS();
+  top.onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+
+  /* Mobile menu */
+  const bg=$('#burger'),menu=$('#menu');
+  const setM=o=>{menu.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.innerHTML=o?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>';document.body.style.overflow=o?'hidden':''};
+  bg.onclick=()=>setM(!menu.classList.contains('open'));
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setM(false)));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))setM(false)});
+
+  /* Active link */
+  const links=$$('.menu a[href^="#"]');
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+  ['stays','rates','amenities','eaa','info','gallery','contact'].forEach(id=>spy.observe(document.getElementById(id)));
+
+  /* Reveal, counters, timeline */
+  const cnt=el=>{const end=+el.dataset.count;if(reduce){el.textContent=end+'+';return}let t0;const st=t=>{t0??=t;const p=Math.min((t-t0)/1300,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+'+';if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(cnt);io.unobserve(e.target)}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  $$('.rv-up,.hl').forEach(el=>io.observe(el));
+  const tl=$('#timeline'),tls=$$('.tl');
+  new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;tl.style.setProperty('--prog','100%');tls.forEach((t,i)=>setTimeout(()=>t.classList.add('lit'),reduce?0:i*260));o.disconnect()}),{threshold:.4}).observe(tl);
+
+  /* Planner estimate */
+  const site=$('#pSite'),out=$('#nights'),est=$('#est'),rule=$('#rule'),date=$('#pDate');
+  date.min=new Date().toISOString().split('T')[0];
+  let n=2;
+  const calc=()=>{const[price,min,max]=site.value.split('|').map(Number);
+    out.textContent=n;est.textContent='$'+(price*n).toLocaleString();
+    let msg='Starting rate, taxes not included',warn=false;
+    if(n<min){msg=`This stay needs at least ${min} nights`;warn=true}
+    else if(max&&n>max){msg=`This stay allows up to ${max} nights`;warn=true}
+    else if(n>=7&&!max){msg='Ask about weekly and monthly rates'}
+    rule.textContent=msg;rule.classList.toggle('warn',warn)};
+  $('#nMinus').onclick=()=>{n=Math.max(1,n-1);calc()};
+  $('#nPlus').onclick=()=>{n=Math.min(30,n+1);calc()};
+  site.onchange=calc;calc();
+
+  /* Rates filter */
+  const fbtn=$$('.filter button'),rows=$$('#rateTable .tr:not(.th)');
+  const filt=f=>{fbtn.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));rows.forEach(r=>{const show=f==='all'||r.dataset.t===f;r.classList.toggle('hide',!show);if(show&&!reduce){r.classList.remove('pop');void r.offsetWidth;r.classList.add('pop')}})};
+  fbtn.forEach(b=>b.onclick=()=>filt(b.dataset.f));
+  $$('.stay').forEach(s=>s.addEventListener('click',()=>filt(s.dataset.filter)));
+
+  /* Vertical tabs */
+  const vts=$$('.vt');
+  const sel=t=>vts.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).classList.toggle('show',on)});
+  vts.forEach((t,i)=>{t.onclick=()=>sel(t);t.onkeydown=e=>{let k=null;if(e.key==='ArrowDown'||e.key==='ArrowRight')k=vts[(i+1)%vts.length];if(e.key==='ArrowUp'||e.key==='ArrowLeft')k=vts[(i-1+vts.length)%vts.length];if(k){e.preventDefault();sel(k);k.focus()}}});
+
+  /* Gallery strip + lightbox */
+  const strip=$('#strip'),shots=$$('.shot');
+  const by=d=>strip.scrollBy({left:d*(shots[0].offsetWidth+18),behavior:reduce?'auto':'smooth'});
+  $('#gPrev').onclick=()=>by(-1);$('#gNext').onclick=()=>by(1);
+  const lb=$('#lb'),lbI=$('#lbI'),lbC=$('#lbC');let idx=0,last;
+  const show=i=>{idx=(i+shots.length)%shots.length;const im=shots[idx].querySelector('img');lbI.src=im.src;lbI.alt=im.alt;lbC.textContent=shots[idx].querySelector('figcaption').textContent};
+  const open=i=>{last=document.activeElement;show(i);lb.classList.add('open');document.body.style.overflow='hidden';$('#lbX').focus()};
+  const close=()=>{lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()};
+  shots.forEach((s,i)=>{s.tabIndex=0;s.setAttribute('role','button');s.onclick=()=>open(i);s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}}});
+  $('#lbX').onclick=close;$('#lbP').onclick=()=>show(idx-1);$('#lbN').onclick=()=>show(idx+1);
+  lb.onclick=e=>{if(e.target===lb)close()};
+  addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+
+  /* Contact form: validate, then open the guest's email app */
+  const f=$('#cform');
+  const chk=(id,ok)=>{document.getElementById(id).parentElement.classList.toggle('bad',!ok);return ok};
+  f.addEventListener('submit',e=>{e.preventDefault();
+    const nm=f.name.value.trim(),em=f.email.value.trim(),m=f.message.value.trim();
+    const ok=[chk('fn',nm.length>1),chk('fe',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)),chk('fm',m.length>=10)].every(Boolean);
+    if(!ok){f.querySelector('.bad input,.bad textarea').focus();return}
+    location.href=`mailto:sleepyhollowfarm@gmail.com?subject=${encodeURIComponent('Website inquiry: '+f.topic.value)}&body=${encodeURIComponent(`Name: ${nm}\nEmail: ${em}\nTopic: ${f.topic.value}\n\n${m}`)}`;
+    $('#ok').classList.add('show')});
+  ['fn','fe','fm'].forEach(id=>document.getElementById(id).addEventListener('input',e=>e.target.parentElement.classList.remove('bad')));
+})();
+</script>
+</body>
+</html>
